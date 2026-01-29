@@ -26,3 +26,25 @@ Example:
 ```
 atd::Controller Controller1(vex::controllerType::primary);
 ```
+
+### printAt
+```void adt::Controller::printAt(int row, int col, const char* format, ...)```
+Parameters:
+| Name    | Explanation |
+| -------- | ------- |
+| row    | The row to print on |
+| col    | The column to print on |
+| format    | The text to print |
+| ...    | Additonal Arguements |
+
+Example:
+```
+atd::Controller Controller1();
+
+int main(){
+  Controller1.printAt(1, 1, "Hello, VEX!");
+}
+```
+
+
+
