@@ -2,7 +2,7 @@
 Welcome to the Documentation for the Advanced Template
 
 ## Advanced Controller
-**Initalization:**
+### Initalization
 
 ```atd::Controller::Controller()```
 
