@@ -4,19 +4,23 @@ Welcome to the Documentation for the Advanced Template
 ## Advanced Controller
 ### Initalization
 
-```atd::Controller::Controller()```
+```cpp
+atd::Controller::Controller()
+```
 
 Brief: Creates a new Controller object.
 
 Example:
-```
+```cpp
 atd::Controller Controller1();
 ```
 
 ***
 
 
-```adt::Controller::Controller(vex::controllerType type)```
+```cpp
+adt::Controller::Controller(vex::controllerType type)
+```
 
 Brief: Creates a new Controller object.
 
@@ -26,7 +30,7 @@ Parameters:
 | type    | The type of controller being created. This can be set to primary or partner. |
 
 Example:
-```
+```cpp
 atd::Controller Controller1(vex::controllerType::primary);
 ```
 
@@ -35,7 +39,9 @@ atd::Controller Controller1(vex::controllerType::primary);
 
 
 ### printAt
-```void adt::Controller::printAt(int row, int col, const char* format, ...)```
+```cpp
+void adt::Controller::printAt(int row, int col, const char* format, ...)
+```
 Parameters:
 | Name    | Explanation |
 | -------- | ------- |
@@ -45,7 +51,7 @@ Parameters:
 | ...    | Additonal Arguements |
 
 Example:
-```
+``` cpp
 atd::Controller Controller1();
 
 int main(){
@@ -57,11 +63,13 @@ int main(){
 Threads are used to run functions asynchronously. While ```vex::thread``` works fine in basic cases, Advanced Thread has more advanced capabilities, such as allowing for lambda functions.
 ### Initalization
 
-```atd::Thread::Thread()```
+```cpp
+atd::Thread::Thread()
+```
 Brief: Creates a new Thread.
 
 Example:
-```
+```cpp
 atd::Thread Thread1();
 ```
 
@@ -69,7 +77,9 @@ atd::Thread Thread1();
 ***
 
 
-```atd::Thread::Thread( int  (* callback)(void) )```
+```cpp
+atd::Thread::Thread( int  (* callback)(void) )
+```
 
 Brief: Creates a new Thread.
 
@@ -79,7 +89,7 @@ Parameters:
 | callback | The referenced function to run async. Must be C-Style |
 
 Example:
-```
+```cpp
 int foo1(){
   while (true) {
     Controller1.Screen.clearScreen();
@@ -96,7 +106,9 @@ void function(){
 
 ***
 
-```atd::Thread::Thread( int  (* callback)(void *), void *arg )```
+```cpp
+atd::Thread::Thread( int  (* callback)(void *), void *arg )
+```
 
 Brief: Creates a new Thread.
 
@@ -107,7 +119,7 @@ Parameters:
 | arg | Pointer to the arguments to pass to the function |
 
 Example:
-```
+```cpp
 int foo1(std::string text){
   while (true) {
     Controller1.Screen.clearScreen();
